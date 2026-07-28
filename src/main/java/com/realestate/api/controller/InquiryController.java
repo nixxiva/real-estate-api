@@ -8,7 +8,7 @@ import com.realestate.api.entity.Inquiry;
 import com.realestate.api.service.InquiryService;
 import org.springframework.web.bind.annotation.CrossOrigin;
 
-@CrossOrigin(origins = {"http://127.0.0.1:5500","http://localhost:5500",,
+@CrossOrigin(origins = {"http://127.0.0.1:5500","http://localhost:5500",
         "https://nixxiva.github.io"})
 @RestController
 @RequestMapping("/api/inquiries")
